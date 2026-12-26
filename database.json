@@ -1,0 +1,255 @@
+[
+  {
+    "id": "pc-seed-1",
+    "email": "aarav.pulchowk@gmail.com",
+    "name": "Aarav Shrestha",
+    "insta": "aarav_078bce",
+    "avatar": "",
+    "department": "078 BCE (Civil)",
+    "bio": "Into structural engineering, classic Nepali rock, and early morning gym sessions.",
+    "campus": "Pulchowk Campus",
+    "share": {
+      "name": true,
+      "insta": true,
+      "email": true
+    },
+    "picks": {
+      "music.nepali": [
+        "1974 AD",
+        "Sajjan Raj Vaidya",
+        "Albatross",
+        "Bartika Eam Rai"
+      ],
+      "music.hindi": [
+        "Arijit Singh",
+        "Prateek Kuhad",
+        "The Local Train"
+      ],
+      "music.english": [
+        "Pink Floyd",
+        "Arctic Monkeys",
+        "Radiohead"
+      ],
+      "books": [
+        "1984",
+        "Sapiens",
+        "The Brothers Karamazov"
+      ],
+      "research": [
+        "Structural Engineering",
+        "Earthquake Engineering"
+      ],
+      "teach": [
+        "Engineering Mechanics",
+        "Engineering Maths I"
+      ],
+      "learn": [
+        "Engineering Drawing",
+        "C Programming"
+      ],
+      "philosophy": [
+        "Marcus Aurelius",
+        "Albert Camus",
+        "Nietzsche"
+      ],
+      "art": [
+        "Architectural Rendering",
+        "Sketching"
+      ],
+      "movies": [
+        "Interstellar",
+        "Oppenheimer",
+        "Inception"
+      ],
+      "series": [
+        "Breaking Bad",
+        "Dark"
+      ],
+      "sports": [
+        "Football",
+        "Chess",
+        "Badminton"
+      ],
+      "fitness": [
+        "Gym",
+        "Looking for a gym mate",
+        "Strength Training"
+      ],
+      "gymtime": [
+        "Morning"
+      ]
+    },
+    "updatedAt": "2026-12-20T10:00:00Z"
+  },
+  {
+    "id": "pc-seed-2",
+    "email": "prashansa.bct@gmail.com",
+    "name": "Prashansa Adhikari",
+    "insta": "prashansa.codes",
+    "avatar": "",
+    "department": "079 BCT (Computer)",
+    "bio": "Building ML projects, reading Murakami, and always down for badminton.",
+    "campus": "Pulchowk Campus",
+    "share": {
+      "name": true,
+      "insta": true,
+      "email": true
+    },
+    "picks": {
+      "music.nepali": [
+        "Swoopna Suman",
+        "Bipul Chettri",
+        "Sajjan Raj Vaidya"
+      ],
+      "music.hindi": [
+        "Anuv Jain",
+        "Shreya Ghoshal",
+        "A. R. Rahman"
+      ],
+      "music.english": [
+        "Taylor Swift",
+        "Cigarettes After Sex",
+        "Coldplay"
+      ],
+      "books": [
+        "Atomic Habits",
+        "Palpasa Cafe"
+      ],
+      "research": [
+        "Artificial Intelligence",
+        "Machine Learning"
+      ],
+      "teach": [
+        "C Programming",
+        "Engineering Physics"
+      ],
+      "learn": [
+        "Engineering Mechanics"
+      ],
+      "philosophy": [
+        "Simone de Beauvoir",
+        "Plato",
+        "Gautama Buddha"
+      ],
+      "art": [
+        "Digital Art",
+        "Watercolour"
+      ],
+      "movies": [
+        "Spirited Away",
+        "Parasite"
+      ],
+      "series": [
+        "Attack on Titan",
+        "Sherlock"
+      ],
+      "sports": [
+        "Badminton",
+        "Chess",
+        "Table Tennis"
+      ],
+      "fitness": [
+        "Yoga",
+        "Running"
+      ],
+      "gymtime": [
+        "Evening"
+      ]
+    },
+    "updatedAt": "2026-12-21T14:30:00Z"
+  },
+  {
+    "id": "pc-seed-3",
+    "email": "rohan.bme@gmail.com",
+    "name": "Rohan Thapa",
+    "insta": "rohan_lifts",
+    "avatar": "",
+    "department": "078 BME (Mechanical)",
+    "bio": "Robotics, Stoicism, heavy lifts, and campus cricket.",
+    "campus": "Pulchowk Campus",
+    "share": {
+      "name": true,
+      "insta": true,
+      "email": false
+    },
+    "picks": {
+      "music.nepali": [
+        "Nepathya",
+        "Cobweb",
+        "Neetesh Jung Kunwar"
+      ],
+      "music.hindi": [
+        "Seedhe Maut",
+        "Divine",
+        "KK"
+      ],
+      "music.english": [
+        "Metallica",
+        "Kendrick Lamar",
+        "Linkin Park"
+      ],
+      "books": [
+        "The Alchemist",
+        "Sapiens"
+      ],
+      "research": [
+        "Renewable Energy",
+        "Robotics"
+      ],
+      "teach": [
+        "Engineering Mechanics",
+        "Engineering Chemistry",
+        "Engineering Drawing"
+      ],
+      "learn": [
+        "Engineering Maths I"
+      ],
+      "philosophy": [
+        "Seneca",
+        "Aristotle"
+      ],
+      "art": [
+        "Sketching"
+      ],
+      "movies": [
+        "The Dark Knight",
+        "3 Idiots"
+      ],
+      "series": [
+        "Breaking Bad",
+        "Kota Factory"
+      ],
+      "sports": [
+        "Cricket",
+        "Volleyball",
+        "Football"
+      ],
+      "fitness": [
+        "Gym",
+        "Looking for a gym mate",
+        "Strength Training"
+      ],
+      "gymtime": [
+        "Evening"
+      ]
+    },
+    "updatedAt": "2026-12-22T09:15:00Z"
+  },
+  {
+    "id": "pc-c3daef4fe9",
+    "email": "anu@gmail.com",
+    "name": "Chhetri Avi",
+    "insta": "",
+    "avatar": "/uploads/pc-c3daef4fe9-1798289458463.jpg",
+    "department": "BCE",
+    "bio": "Hi",
+    "campus": "Pulchowk Campus",
+    "share": {
+      "name": true,
+      "insta": true,
+      "email": true
+    },
+    "picks": {},
+    "updatedAt": "2026-12-26T12:52:22.319Z"
+  }
+]
